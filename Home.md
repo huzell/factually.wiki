@@ -1,4 +1,4 @@
-Welcome to the seeker wiki!
+Welcome to the Seeker wiki!
 
 
-[# Developer Guide](https://github.com/huzell/seeker/wiki/Developer-Guide)
+# [Developer Guide](https://github.com/huzell/seeker/wiki/Developer-Guide)
