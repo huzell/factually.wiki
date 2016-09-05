@@ -1,4 +1,4 @@
-This page is intended to show what the overal build plan of the project is and what is on the TODO-list.
+This page is intended to show what the overall build plan of the project is and what is on the TODO-list.
 
 
 ### 1. Set up a [Node-js](https://nodejs.org/en/) project
