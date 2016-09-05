@@ -1,4 +1,3 @@
-Welcome to the Seeker wiki!
 
 
 # [Mailing List/Discussion Group](https://groups.google.com/forum/#!forum/seekerproject/new)
