@@ -1,6 +1,9 @@
 Welcome to the Seeker wiki!
 
 
+# [Mailing List/Discussion Group](https://groups.google.com/forum/#!forum/seekerproject/new)
+If you have any questions please ask them here.
+
 # [Developer Guide](https://github.com/huzell/seeker/wiki/Developer-Guide)
 
 
