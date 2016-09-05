@@ -8,4 +8,4 @@ The Developer Guide contains information about how you can contribute to the pro
 
 # [Build Plan](https://github.com/huzell/seeker/wiki/Build-Plan)
 The Build Plan is the project TODO-list. If you want to get involved, this is where you pick something.
-The list will be continiously added to and tasks on the completed tasks will be crossed out but kept for clearity.
+The list will be continiously added to and completed tasks will be crossed out but kept for clearity.
